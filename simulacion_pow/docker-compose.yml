@@ -1,0 +1,9 @@
+services:
+  nodo1:
+    build: .
+
+  nodo2:
+    build: .
+
+  nodo3:
+    build: .
